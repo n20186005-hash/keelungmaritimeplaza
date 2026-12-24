@@ -16,6 +16,9 @@ const govTourismUrl = "https://klctb.klcg.gov.tw/";
 <!doctype html>
 <html lang="zh-Hant-TW">
   <head>
+    <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+    <template data-adsense-disabled><script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script></template>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>基隆海洋廣場攻略｜交通停車、夜景、開放時間與附近景點</title>
@@ -75,7 +78,7 @@ const govTourismUrl = "https://klctb.klcg.gov.tw/";
 
         <nav class="desktop-nav" aria-label="主要導覽">
           <a href="#highlights">景點特色</a>
-          <a href="#weather">即時天氣</a>
+          <a href="#weather">天氣預報</a>
           <a href="#night-view">夜景攝影</a>
           <a href="#quarterly">季度策略</a>
           <a href="#heritage">港城故事</a>
@@ -167,27 +170,7 @@ const govTourismUrl = "https://klctb.klcg.gov.tw/";
       </section>
 
       <div class="weather-anchor" id="weather">
-        <WeatherPanel server:defer>
-          <section class="section weather-section" slot="fallback" aria-labelledby="weather-loading-title">
-            <div class="shell">
-              <div class="section-heading centered-heading">
-                <p class="kicker">即時天氣</p>
-                <h2 id="weather-loading-title">現在的基隆港邊，天氣如何？</h2>
-                <p>出發前先看港邊的即時天氣與未來一週趨勢，決定要不要帶傘、穿什麼、幾點來看夕陽。</p>
-              </div>
-              <div class="weather-card" aria-busy="true">
-                <div class="weather-now">
-                  <span class="weather-placeholder weather-placeholder-icon" aria-hidden="true"></span>
-                  <span class="weather-placeholder weather-placeholder-temp" aria-hidden="true"></span>
-                  <span class="weather-placeholder weather-placeholder-line" aria-hidden="true"></span>
-                </div>
-                <div class="weather-body">
-                  <p class="weather-loading-text">正在取得港區最新天氣與一週預報⋯⋯</p>
-                </div>
-              </div>
-            </div>
-          </section>
-        </WeatherPanel>
+        <WeatherPanel />
       </div>
 
       <section class="section reviews-section" id="reviews" aria-labelledby="reviews-title">
