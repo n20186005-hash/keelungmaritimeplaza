@@ -5,8 +5,7 @@
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page",
-    "run_worker_first": ["/_server-islands/*"]
+    "not_found_handling": "404-page"
   },
   "observability": {
     "enabled": true,
